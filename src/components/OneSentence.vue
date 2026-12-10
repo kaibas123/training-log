@@ -18,14 +18,14 @@ import {useOne, one, useWrong} from "../../reactions.js";
 </template>
 
 <style scoped>
-textarea {
-  width: 100%;
-  height: 250px;
-  resize: none;
-  border-radius: 5px;
-  outline: 0;
-  border: 0;
-  box-shadow: 0 0 3px #0005;
-  padding: .75rem 1rem;
-}
+  textarea {
+    width: 100%;
+    height: 250px;
+    resize: none;
+    border-radius: 5px;
+    outline: 0;
+    border: 0;
+    box-shadow: 0 0 3px #0005;
+    padding: .75rem 1rem;
+  }
 </style>

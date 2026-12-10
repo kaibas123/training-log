@@ -13,7 +13,7 @@
     let now = timelineKey.value[timelineKey.value.length - 1];
 
     info.start = [...now[now.length - 1]['end']];
-    info.start = info.start[0] === "12" ? info.start = ['13', "00"] : (info.start[0] === "18" ? ["18", "40"] : info.start);
+    info.start = info.start[0] === "12" ? info.start = ['13', "00"] : (info.start[0] === "18" ? ["19", "00"] : info.start);
     info.end = [String(info.start[0] * 1 + 1).padStart(2, "0"), "00"];
     timelineKey.value.push([info]);
     timelineValue.value.push("");
@@ -28,7 +28,7 @@
   function splitCell(index, cellIndex) {
     let minus = timelineKey.value[index].splice(cellIndex, 1);
     timelineKey.value.splice(index + 1, 0, minus);
-    timelineKey.value.splice(index + 1, 0, "");
+    timelineValue.value.splice(index + 1, 0, "");
   }
 </script>
 
