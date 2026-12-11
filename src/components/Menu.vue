@@ -293,34 +293,34 @@ import {
     /* =======================
         내일 할 일
     ======================= */
-    if (useTomorrow.value) {
-      cursorY = prepareSection(30);
-
-      drawSectionTitle("내일 할 일", cursorY + 15);
-
-      const tomorrowBody = tomorrow.value.map((v, i) => [
-        String(i + 1),
-        v ?? "",
-      ]);
-
-      autoTable(doc, {
-        startY: cursorY + 20,
-        head: [["번호", "할 일"]],
-        body: tomorrowBody,
-        styles: normalStyle,
-        headStyles: headStyle,
-        columnStyles: {
-          0: { cellWidth: CONTENT_WIDTH * 0.1, halign: "center" },
-          1: { cellWidth: CONTENT_WIDTH * 0.9 },
-        },
-        didParseCell(data) {
-          data.cell.styles.font = "NotoSansKR";
-          data.cell.styles.fontStyle = "normal";
-        },
-      });
-
-      cursorY = doc.lastAutoTable.finalY;
-    }
+    // if (useTomorrow.value) {
+    //   cursorY = prepareSection(30);
+    //
+    //   drawSectionTitle("내일 할 일", cursorY + 15);
+    //
+    //   const tomorrowBody = tomorrow.value.map((v, i) => [
+    //     String(i + 1),
+    //     v ?? "",
+    //   ]);
+    //
+    //   autoTable(doc, {
+    //     startY: cursorY + 20,
+    //     head: [["번호", "할 일"]],
+    //     body: tomorrowBody,
+    //     styles: normalStyle,
+    //     headStyles: headStyle,
+    //     columnStyles: {
+    //       0: { cellWidth: CONTENT_WIDTH * 0.1, halign: "center" },
+    //       1: { cellWidth: CONTENT_WIDTH * 0.9 },
+    //     },
+    //     didParseCell(data) {
+    //       data.cell.styles.font = "NotoSansKR";
+    //       data.cell.styles.fontStyle = "normal";
+    //     },
+    //   });
+    //
+    //   cursorY = doc.lastAutoTable.finalY;
+    // }
 
     /* =======================
         한 줄 요약
